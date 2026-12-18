@@ -1,10 +1,6 @@
 CogKR with FSLM: Learning Style Prediction
 This repository contains the official implementation of the CogKR (Cognitive Knowledge Reasoning) framework applied to the Felder-Silverman Learning Style Model (FSLSM). 
 
-⚠️ Data Availability & Privacy
-To protect participant privacy, this repository does not contain the raw RDF files containing student names and email addresses. 
-The model was trained on a de-identified dataset. The re-identification key is securely held offline. If you require access to the data for academic verification, please contact the authors under a data-use agreement.
-
 📊 Dataset Citation
 The dataset utilized in this project was originally collected and published in the following paper. The authors transformed the standard FSLSM questionnaire specifically for computing and algorithm education.
 Paper: M. Yousuf, S. I. Jami, S. Wasi, and M. S. Siddiqui, "Knowledge Graph Representation of Felder-Silverman Learning Style Model for Computing Education,"IEEE Access, 2024. 
