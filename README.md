@@ -25,4 +25,3 @@ Run the Jupyter Notebooks to reproduce the training and visualizations.
 
 📝 Citation
 If you use this code in your research, please cite our paper (Citation details to be added upon publication).
-The dataset used in this study is included in this repository as all_triples.txt (and related files).
