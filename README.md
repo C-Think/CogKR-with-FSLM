@@ -15,7 +15,7 @@ Note:To respect privacy and intellectual property, the raw RDF dataset is not ho
 🚀 Setup & Reproduction
 1. Clone this repository:
   ```bash
-    git clone https://github.com/erumumtaz/CogKR-with-FSLM.git
+    git clone https://github.com/C-Think/CogKR-with-FSLM.git
 
 2. Install the required Python packages:
 bash
@@ -25,4 +25,4 @@ Run the Jupyter Notebooks to reproduce the training and visualizations.
 
 📝 Citation
 If you use this code in your research, please cite our paper (Citation details to be added upon publication).
-
+The dataset used in this study is included in this repository as all_triples.txt (and related files).
